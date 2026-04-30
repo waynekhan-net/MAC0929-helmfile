@@ -16,7 +16,7 @@ releases:
 - name: sonarqube
   namespace: sonarqube
   chart: sonarqube/sonarqube
-  version: 2025.3
+  version: 2026.2.1
   values:
   - dev/sonarqube/values.yaml
 - name: sonarqube-dce
